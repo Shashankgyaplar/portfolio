@@ -3,7 +3,7 @@ export default function Contact() {
         <section className="section section--alt" id="contact">
             <div className="container">
                 <div className="section__header reveal">
-                    <span className="section__tag">06</span>
+                    <span className="section__tag">07</span>
                     <h2 className="section__title">Let's Work Together</h2>
                 </div>
                 <div className="contact__container">

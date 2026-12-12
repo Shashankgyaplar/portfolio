@@ -1,8 +1,15 @@
-import { useState } from 'react'
-
 const projects = [
     {
         number: '01',
+        title: 'NexusPay',
+        subtitle: 'Payment Safety Layer for AI Shopping Agents',
+        tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Razorpay'],
+        description:
+            'A server-enforced validation buffer between AI shopping agents and the Razorpay gateway, guarding against prompt injection and price hallucination. Enforces a 20% margin guardrail with a human-in-the-loop approval step, verifies SHA-256 HMAC signatures and tracks margin health on a live dashboard.',
+        link: 'https://github.com/Shashankgyaplar/NexusPay',
+    },
+    {
+        number: '02',
         title: 'CardAdvisor',
         subtitle: 'Smart Credit Card Advisor for India',
         tags: ['React', 'Node.js', 'Express', 'MongoDB'],
@@ -12,7 +19,7 @@ const projects = [
         liveLink: 'https://card-advisor-snowy.vercel.app/',
     },
     {
-        number: '02',
+        number: '03',
         title: 'ShadowBrowse',
         subtitle: 'Secure Sandbox Virtual Browser',
         tags: ['Go', 'React', 'Docker', 'Browser Extension'],
@@ -21,7 +28,7 @@ const projects = [
         link: 'https://github.com/VincentSamuelPaul/ShadowBrowse',
     },
     {
-        number: '03',
+        number: '04',
         title: 'Voting DApp',
         subtitle: 'Decentralized Election Platform',
         tags: ['Solidity', 'Hardhat', 'React', 'Ethers.js'],
@@ -30,7 +37,7 @@ const projects = [
         link: 'https://github.com/shashankgyaplar/Voting_app',
     },
     {
-        number: '04',
+        number: '05',
         title: 'BehaviorVault',
         subtitle: 'Continuous Behavioral Authentication System',
         tags: ['React Native', 'FastAPI', 'TensorFlow Lite', 'MongoDB'],
@@ -41,29 +48,17 @@ const projects = [
 ]
 
 export default function Projects() {
-    const [expandedIndex, setExpandedIndex] = useState(null)
-
-    const handleClick = (index) => {
-        setExpandedIndex((prev) => (prev === index ? null : index))
-    }
-
     return (
         <section className="section" id="projects">
             <div className="container">
                 <div className="section__header reveal">
-                    <span className="section__tag">03</span>
+                    <span className="section__tag">04</span>
                     <h2 className="section__title">Featured Projects</h2>
                 </div>
                 <div className="projects__grid">
                     {projects.map((project, index) => (
                         <div className="reveal" key={project.title}>
-                            <article
-                                className={`project__card bento-item${expandedIndex === index ? ' expanded' : ''}`}
-                                onClick={() => handleClick(index)}
-                                role="button"
-                                tabIndex={0}
-                                onKeyDown={(e) => e.key === 'Enter' && handleClick(index)}
-                            >
+                            <article className="project__card bento-item">
                                 <div className="project__card-inner">
                                     <div className="project__card-front">
                                         <div className="project__number">{project.number}</div>
@@ -75,11 +70,6 @@ export default function Projects() {
                                                     <span key={tag}>{tag}</span>
                                                 ))}
                                             </div>
-                                        </div>
-                                        <div className="project__arrow">
-                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                                <path d="M7 17L17 7M17 7H7M17 7v10" />
-                                            </svg>
                                         </div>
                                     </div>
                                     <div className="project__description">

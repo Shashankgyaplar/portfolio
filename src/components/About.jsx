@@ -16,7 +16,7 @@ export default function About() {
                             breaking them, and rebuilding them better.
                         </p>
                         <p className="about__text" style={{ fontSize: '1.05rem', lineHeight: '1.9' }}>
-                            Currently pursuing my BTech at the intersection of IoT, Cybersecurity,
+                            Currently pursuing my BE at the intersection of IoT, Cybersecurity,
                             and Blockchain — I work across the full development spectrum. From
                             architecting Java-based systems and crafting React frontends to designing
                             in Figma and writing Solidity smart contracts.
@@ -38,7 +38,7 @@ export default function About() {
                                 </svg>
                             ),
                             title: 'Education',
-                            value: 'BTech CSE — IoT, Cybersecurity & Blockchain',
+                            value: 'BE CSE — IoT, Cybersecurity & Blockchain',
                         },
                         {
                             icon: (

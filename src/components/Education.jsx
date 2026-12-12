@@ -3,7 +3,7 @@ export default function Education() {
         <section className="section" id="education">
             <div className="container">
                 <div className="section__header reveal">
-                    <span className="section__tag">05</span>
+                    <span className="section__tag">06</span>
                     <h2 className="section__title">Education</h2>
                 </div>
                 <div className="education__card bento-item reveal">
@@ -16,7 +16,7 @@ export default function Education() {
                     <div className="education__info">
                         <div className="education__top">
                             <div>
-                                <h3 className="education__degree">BTech in Computer Science Engineering</h3>
+                                <h3 className="education__degree">BE in Computer Science Engineering</h3>
                                 <p className="education__spec">
                                     Specialization: IoT, Cybersecurity & Blockchain Technology
                                 </p>

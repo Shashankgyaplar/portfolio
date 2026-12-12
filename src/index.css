@@ -1566,3 +1566,15 @@ img {
         grid-row: span 1;
     }
 }
+.experience__list { display: flex; flex-direction: column; gap: 24px; }
+.experience__points { margin: 16px 0 0; padding-left: 18px; color: var(--text-secondary); line-height: 1.8; list-style: disc; }
+.achievement__link { display: inline-block; margin-top: 10px; font-size: 0.9rem; color: var(--text-primary); text-decoration: underline; }
+.experience__list .education__card { width: 100%; max-width: none; }
+.achievements__grid .achievement__card { padding-top: 52px; }
+
+/* Projects are readable without clicking */
+.project__description { max-height: none; padding: 0 32px 32px; }
+.project__card { cursor: default; }
+/* Readable contrast */
+.btn--primary { color: var(--bg-primary); }
+:root { --text-tertiary: #8e8e98; }

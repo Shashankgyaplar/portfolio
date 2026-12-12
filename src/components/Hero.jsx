@@ -43,11 +43,14 @@ export default function Hero() {
                         }}>
                             Get In Touch
                         </a>
+                        <a href="/Shashank_G_Yaplar_Resume.pdf" className="btn btn--outline" target="_blank" rel="noopener noreferrer">
+                            Resume
+                        </a>
                     </div>
 
                     <div className="hero__stats reveal">
                         <div className="hero__stat">
-                            <span className="hero__stat-number">4+</span>
+                            <span className="hero__stat-number">5</span>
                             <span className="hero__stat-label">Major Projects</span>
                         </div>
                         <div className="hero__stat-divider"></div>

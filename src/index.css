@@ -1578,3 +1578,5 @@ img {
 /* Readable contrast */
 .btn--primary { color: var(--bg-primary); }
 :root { --text-tertiary: #8e8e98; }
+
+.achievement__link { position: relative; z-index: 2; }
